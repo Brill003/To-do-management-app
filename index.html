@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Will-do's To-Do List</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+        <div id="no-edit">
+            <h1><span>Will-Do<i>'s</i> <span>To-Do List</span></span></h1>
+            <div id="input-container">
+            <input type="text" id="taskInput" placeholder="Add a new task..." autofocus>
+            <button id="add" onclick=addTask()>+</button>
+            </div>
+
+            <div id="taskList">
+                <!-- <div class="task">
+                    <p class="title">Buy groceries</p>
+                    <p><i>Description...</i></p>
+                    <div class="buttons">
+                        <input type='checkbox' class="done">
+                        <div class="buttons-left"></div>
+                            <button class="edit">Edit</button>
+                            <button class="delete">Delete</button>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+        <div id="editarea">
+            <h2 style="text-align: center;">Edit Task</h2>
+                <div id="editbox" style="display:flex; flex-direction: column; align-items: center; gap:10px;">
+                    <textarea id="editInput" placeholder="Edit task..."></textarea>
+                    <button onclick=editTask() id="save">Save</button>
+                    <button id="cancel" onclick="cancelButton()">Cancel</button>
+                </div>
+        </div>
+        <script  src="script.js"></script>
+    </body>
+</html>
